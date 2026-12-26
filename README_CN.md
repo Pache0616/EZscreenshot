@@ -4,9 +4,9 @@
 
 > [!IMPORTANT]
 > **🚧 项目状态：开发中 (Work in Progress)**
-> `EZscreenshot` 目前处于早期积极开发阶段。核心截屏、范围微调、矢量标注/马赛克、桌面悬浮贴图与离线 `PP-OCRv5` 识图主流程已可用，但界面细节、配置文件项（`ezscreenshot.ini`）与扩展特性仍在持续迭代中，欢迎提交 Issue 与 PR。
+> `EZscreenshot` 目前处于早期开发阶段。核心截屏、范围微调、矢量标注/马赛克、桌面悬浮贴图与离线 识图主流程已可用，但界面细节、配置文件项与扩展特性仍在持续迭代中。
 
-使用**纯 C11 语言**（`Win32 API` + `GDI+ Flat API` + `DWM` + 按需动态加载 `ONNX Runtime C API`）编写的轻量级、低占用类 Snipaste 截屏、桌面贴图与离线 `PP-OCRv5` 文字识别工具。单文件绿色可执行程序（约 `300 KB`），无 C++ 运行时或重型 GUI 框架依赖。
+使用**纯 C语言**编写的轻量级、低占用截屏、桌面贴图与离线文字识别工具,旨在矢量化实现QQ/WeChat截图功能。
 
 ---
 
@@ -88,6 +88,7 @@
 - *（可选，用于 OCR）* `onnxruntime.dll`（`>= 1.14`，Win11 系统 `System32` 通常已自带，也可放于程序同目录）；`models/` 下的 `PP-OCRv5` 模型文件若不存在，首次触发 OCR 时可自动下载。
 
 ### 编译构建
+
 ```powershell
 mingw32-make
 ```
