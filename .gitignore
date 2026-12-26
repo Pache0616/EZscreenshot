@@ -1,0 +1,23 @@
+# Build outputs and binaries
+build/
+*.o
+*.obj
+*.exe
+*.dll
+
+# Local runtime configuration
+ezscreenshot.ini
+*.ini
+
+# # Downloaded ONNX OCR model weights (auto-downloaded on first OCR use)
+# models/*.onnx
+# models/*.txt
+# models/*.yml
+
+# Editor / OS metadata
+.vscode/
+.idea/
+*.swp
+*~
+Thumbs.db
+Desktop.ini
